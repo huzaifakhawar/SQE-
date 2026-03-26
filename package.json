@@ -1,0 +1,47 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test": "node tests/runner.js",
+    "test:firefox": "TEST_BROWSER=firefox node tests/runner.js",
+    "test:chrome": "TEST_BROWSER=chrome node tests/runner.js",
+    "test:webdriver:blank": "node tests/webdriver-runner.js selenium-ide/blank.side firefox",
+    "test:webdriver:examples": "node tests/webdriver-runner.js selenium-ide/checkexamples.side firefox",
+    "test:webdriver:forms": "node tests/webdriver-runner.js selenium-ide/forms.side firefox",
+    "test:webdriver:nav": "node tests/webdriver-runner.js selenium-ide/navigation.side firefox",
+    "test:webdriver:responsive": "node tests/webdriver-runner.js selenium-ide/responsive.side firefox",
+    "test:webdriver:ui": "node tests/webdriver-runner.js selenium-ide/ui-ux.side firefox",
+    "test:webdriver:all": "npm run test:webdriver:blank && npm run test:webdriver:examples && npm run test:webdriver:forms && npm run test:webdriver:nav && npm run test:webdriver:responsive && npm run test:webdriver:ui",
+    "test:webdriver:chrome": "node tests/webdriver-runner.js selenium-ide/blank.side chrome"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.1.0",
+    "antd": "^6.3.4",
+    "axios": "^1.13.6",
+    "dayjs": "^1.11.20",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.2",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "vite": "^8.0.1",
+    "selenium-webdriver": "^4.25.0",
+    "chromedriver": "^131.0.0",
+    "geckodriver": "^3.2.0"
+  }
+}
